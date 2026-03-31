@@ -28,9 +28,10 @@ import { Specialty } from '../specialty';
 import { SpecialtyService } from '../specialty.service';
 
 @Component({
+  standalone: false,
   selector: 'app-specialty-add',
   templateUrl: './specialty-add.component.html',
-  styleUrls: ['./specialty-add.component.css'],
+  styleUrl: './specialty-add.component.css',
 })
 export class SpecialtyAddComponent implements OnInit {
   @ViewChild('specialityForm', { static: true }) specialityForm: NgForm;

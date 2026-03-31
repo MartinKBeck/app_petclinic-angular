@@ -30,12 +30,13 @@ import {PetTypeService} from '../../pettypes/pettype.service';
 import {PetService} from '../pet.service';
 import {OwnerService} from '../../owners/owner.service';
 
-import * as moment from 'moment';
+import moment from 'moment';
 
 @Component({
+  standalone: false,
   selector: 'app-pet-add',
   templateUrl: './pet-add.component.html',
-  styleUrls: ['./pet-add.component.css']
+  styleUrl: './pet-add.component.css'
 })
 export class PetAddComponent implements OnInit {
   pet: Pet;

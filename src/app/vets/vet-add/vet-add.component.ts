@@ -28,9 +28,10 @@ import {Router} from '@angular/router';
 import {VetService} from '../vet.service';
 
 @Component({
+  standalone: false,
   selector: 'app-vet-add',
   templateUrl: './vet-add.component.html',
-  styleUrls: ['./vet-add.component.css']
+  styleUrl: './vet-add.component.css'
 })
 export class VetAddComponent implements OnInit {
   vet: Vet;

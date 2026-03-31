@@ -27,9 +27,10 @@ import {Router} from '@angular/router';
 import { finalize } from 'rxjs/operators';
 
 @Component({
+  standalone: false,
   selector: 'app-specialty-list',
   templateUrl: './specialty-list.component.html',
-  styleUrls: ['./specialty-list.component.css']
+  styleUrl: './specialty-list.component.css'
 })
 export class SpecialtyListComponent implements OnInit {
   specialties: Specialty[];

@@ -27,9 +27,10 @@ import {Owner} from '../owner';
 
 
 @Component({
+  standalone: false,
   selector: 'app-owner-detail',
   templateUrl: './owner-detail.component.html',
-  styleUrls: ['./owner-detail.component.css']
+  styleUrl: './owner-detail.component.css'
 })
 export class OwnerDetailComponent implements OnInit {
   errorMessage: string;
