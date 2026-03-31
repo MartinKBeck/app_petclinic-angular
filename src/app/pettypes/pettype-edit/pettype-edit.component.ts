@@ -26,9 +26,10 @@ import {PetTypeService} from '../pettype.service';
 import {ActivatedRoute, Router} from '@angular/router';
 
 @Component({
+  standalone: false,
   selector: 'app-pettype-edit',
   templateUrl: './pettype-edit.component.html',
-  styleUrls: ['./pettype-edit.component.css']
+  styleUrl: './pettype-edit.component.css'
 })
 export class PettypeEditComponent implements OnInit {
   pettype: PetType;

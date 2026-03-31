@@ -24,9 +24,10 @@
 import {Component, OnInit} from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-welcome',
   templateUrl: './welcome.component.html',
-  styleUrls: ['./welcome.component.css']
+  styleUrl: './welcome.component.css'
 })
 export class WelcomeComponent implements OnInit {
 

@@ -27,9 +27,10 @@ import {PetService} from '../pet.service';
 import {Pet} from '../pet';
 
 @Component({
+  standalone: false,
   selector: 'app-pet-list',
   templateUrl: './pet-list.component.html',
-  styleUrls: ['./pet-list.component.css']
+  styleUrl: './pet-list.component.css'
 })
 export class PetListComponent implements OnInit {
   errorMessage: string;
